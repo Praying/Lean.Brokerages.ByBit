@@ -7,9 +7,5 @@
 
     "data-folder": "../../../../Lean/Data/",
     "bybit-api-url": "https://api.bybit.com",
-    "bybit-websocket-url": "wss://stream-testnet.bybit.com",
-
-    "job-user-id": "0",
-    "api-access-token": "",
-    "job-organization-id": ""
+    "bybit-websocket-url": "wss://stream-testnet.bybit.com"
 }
